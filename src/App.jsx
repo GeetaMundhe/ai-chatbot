@@ -1,5 +1,7 @@
 
 import { useState } from "react";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import "./App.css";
 
 function App() {
@@ -112,7 +114,13 @@ setMessages((prev) => [
                 </div>
 
                 <div className="message-text">
-                  {message.text}
+                  {message.sender === "ai" ? (
+                    <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                      {message.text}
+                    </ReactMarkdown>
+                  ) : (
+                    message.text
+                  )}
                 </div>
               </div>
             ))}

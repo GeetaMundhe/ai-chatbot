@@ -3,7 +3,7 @@ const express = require("express");
 const dotenv = require("dotenv");
 const OpenAI = require("openai");
 
-dotenv.config();
+dotenv.config({ path: require("path").join(__dirname, ".env") });
 
 const app = express();
 

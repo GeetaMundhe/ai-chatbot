@@ -177,3 +177,73 @@ body {
     font-size: 23px;
   }
 }
+
+.message-text {
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.message-text h1,
+.message-text h2,
+.message-text h3 {
+  margin: 18px 0 10px;
+  line-height: 1.4;
+}
+
+.message-text p {
+  margin: 10px 0;
+}
+
+.message-text ul,
+.message-text ol {
+  padding-left: 24px;
+  margin: 10px 0;
+}
+
+.message-text li {
+  margin-bottom: 7px;
+}
+
+.message-text pre {
+  background: #1e1e1e;
+  color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 12px 0;
+}
+
+.message-text code {
+  background: #f1f1f1;
+  padding: 3px 5px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.message-text pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.message-text table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  display: block;
+  overflow-x: auto;
+}
+
+.message-text th,
+.message-text td {
+  border: 1px solid #ddd;
+  padding: 9px;
+  text-align: left;
+}
+
+.message-text blockquote {
+  border-left: 4px solid #999;
+  padding-left: 12px;
+  margin: 12px 0;
+}
